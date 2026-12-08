@@ -1,0 +1,22 @@
+# Настройки IDE и редакторов (PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Временные файлы и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Виртуальные окружения
+venv/
+env/
+.venv/
+ENV/
+
+# Системные файлы Windows и macOS
+Thumbs.db
+desktop.ini
+.DS_Store
